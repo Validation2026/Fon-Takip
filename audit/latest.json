@@ -1,27 +1,26 @@
 {
-  "run_at": "2026-12-13T01:50:46+03:00",
+  "run_at": "2026-12-14T01:25:44+03:00",
   "source": "Fonoloji REST API",
   "fund_count": 2540,
   "selected": 400,
-  "accepted_this_run": 364,
-  "cached_recent_valid": 2326,
-  "coverage": 0.9157,
+  "accepted_this_run": 375,
+  "cached_recent_valid": 2325,
+  "coverage": 0.9154,
   "quota_before": {
     "today": 2984,
-    "this_month": 25006
+    "this_month": 24590
   },
   "errors": {
-    "invalid_date": 18,
-    "large_aum_change": 18
+    "invalid_date": 14,
+    "large_aum_change": 11
   },
   "price_date_counts": {
     "2026-12-08": 364,
     "2026-12-09": 357,
-    "2026-12-04": 144,
+    "2026-12-04": 8,
     "2026-12-10": 361,
-    "2026-12-11": 735,
-    "2026-12-07": 364,
-    "2026-12-03": 1
+    "2026-12-11": 1108,
+    "2026-12-07": 127
   },
   "publish_html": true,
   "min_coverage": 0.85,
