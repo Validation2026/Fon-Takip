@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-15T05:59:06+03:00",
+  "retrieved_at": "2026-12-16T05:43:13+03:00",
   "source": "Fonoloji KAP-derived data",
   "status": "PILOT_VERIFIED",
   "watched_funds": [
@@ -694,6 +694,14 @@
       "holdings_record_count": 56,
       "latest_disclosures": [
         {
+          "index": 1711835,
+          "published_at": "2026-12-15T13:38:24+00:00",
+          "subject": "Fon Sürekli Bilgilendirme Formu",
+          "kap_url": "https://www.kap.org.tr/tr/Bildirim/1711835",
+          "payment_review_candidate": false,
+          "summary_excerpt": ""
+        },
+        {
           "index": 1692624,
           "published_at": "2026-11-04T15:29:56+00:00",
           "subject": "Fon Sürekli Bilgilendirme Formu",
@@ -842,14 +850,6 @@
           "published_at": "2026-03-26T03:42:02+00:00",
           "subject": "BYF, Fon Finansal Rapor",
           "kap_url": "https://www.kap.org.tr/tr/Bildirim/1576026",
-          "payment_review_candidate": false,
-          "summary_excerpt": ""
-        },
-        {
-          "index": 1565940,
-          "published_at": "2026-03-04T15:29:14+00:00",
-          "subject": "Portföy Dağılım Raporu",
-          "kap_url": "https://www.kap.org.tr/tr/Bildirim/1565940",
           "payment_review_candidate": false,
           "summary_excerpt": ""
         }
@@ -1042,7 +1042,9 @@
       },
       "holdings_fingerprint": "fc790b8dadc88c028b14cd0144dc5a7e0274d1fb901ba31ad03398649bc6c327",
       "comparison_baseline_available": true,
-      "new_disclosures_since_last_scan": [],
+      "new_disclosures_since_last_scan": [
+        1711835
+      ],
       "source_portfolio_period_changed_since_last_scan": false,
       "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
@@ -1710,6 +1712,14 @@
       "holdings_record_count": 10,
       "latest_disclosures": [
         {
+          "index": 1711878,
+          "published_at": "2026-12-15T14:11:27+00:00",
+          "subject": "Fon Sürekli Bilgilendirme Formu",
+          "kap_url": "https://www.kap.org.tr/tr/Bildirim/1711878",
+          "payment_review_candidate": false,
+          "summary_excerpt": ""
+        },
+        {
           "index": 1692708,
           "published_at": "2026-11-04T15:41:58+00:00",
           "subject": "Fon Sürekli Bilgilendirme Formu",
@@ -1860,14 +1870,6 @@
           "kap_url": "https://www.kap.org.tr/tr/Bildirim/1585385",
           "payment_review_candidate": false,
           "summary_excerpt": ""
-        },
-        {
-          "index": 1583034,
-          "published_at": "2026-04-02T15:47:22+00:00",
-          "subject": "Portföy Dağılım Raporu",
-          "kap_url": "https://www.kap.org.tr/tr/Bildirim/1583034",
-          "payment_review_candidate": false,
-          "summary_excerpt": ""
         }
       ],
       "payment_review_candidates": [],
@@ -1907,7 +1909,9 @@
       },
       "holdings_fingerprint": "07dfb0abd461cf34f503e3b26f0341d474e20adc9cb8652234b9ef8cf606be90",
       "comparison_baseline_available": true,
-      "new_disclosures_since_last_scan": [],
+      "new_disclosures_since_last_scan": [
+        1711878
+      ],
       "source_portfolio_period_changed_since_last_scan": false,
       "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
