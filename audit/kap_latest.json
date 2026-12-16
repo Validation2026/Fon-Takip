@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-16T05:43:13+03:00",
+  "retrieved_at": "2026-12-16T20:40:26+03:00",
   "source": "Fonoloji KAP-derived data",
   "status": "PILOT_VERIFIED",
   "watched_funds": [
@@ -1042,9 +1042,7 @@
       },
       "holdings_fingerprint": "fc790b8dadc88c028b14cd0144dc5a7e0274d1fb901ba31ad03398649bc6c327",
       "comparison_baseline_available": true,
-      "new_disclosures_since_last_scan": [
-        1711835
-      ],
+      "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
       "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
@@ -1909,9 +1907,7 @@
       },
       "holdings_fingerprint": "07dfb0abd461cf34f503e3b26f0341d474e20adc9cb8652234b9ef8cf606be90",
       "comparison_baseline_available": true,
-      "new_disclosures_since_last_scan": [
-        1711878
-      ],
+      "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
       "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
