@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-23T17:30:51+03:00",
+  "retrieved_at": "2026-12-23T23:58:19+03:00",
   "source": "Fonoloji KAP-derived data",
   "status": "PILOT_VERIFIED",
   "watched_funds": [
@@ -17,7 +17,7 @@
       "code": "TLY",
       "portfolio_period": "2026-09-06",
       "holdings_report_publish_date": 1788966007000,
-      "holdings_record_count": 87,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1681496,
@@ -194,64 +194,45 @@
         "latest_kap_period": "2026-09-06",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 51,
-        "distinct_kap_codes": 57,
-        "comparable_unique_codes": 27,
-        "ambiguous_duplicate_codes": [
-          "AKBNK",
-          "AKSEN",
-          "ASELS",
-          "EKGYO",
-          "ENKAI",
-          "EREGL",
-          "FROTO",
-          "GARAN",
-          "ISCTR",
-          "KCHOL",
-          "KRDMD",
-          "MGROS",
-          "OYAKC",
-          "PGSUS",
-          "SAHOL",
-          "SISE",
-          "TCELL",
-          "THYAO",
-          "TRALT",
-          "TUPRS"
-        ],
+        "distinct_kap_codes": 6,
+        "comparable_unique_codes": 6,
+        "ambiguous_duplicate_codes": [],
         "different_source_only_codes": {
           "only_original": [
+            "AKBNK",
+            "AKSEN",
+            "ALKLC",
+            "ANELE",
+            "ASELS",
+            "ATATR",
+            "BIGEN",
             "BIMAS",
-            "QNB",
-            "VAKIFBANK"
+            "CITAS",
+            "EKGYO",
+            "ENKAI",
+            "EREGL",
+            "EUPWR",
+            "EUREN",
+            "FROTO"
           ],
-          "only_kap": [
-            "TRDHVKAE2629",
-            "TRDTERV12719",
-            "TRDTERVK2618",
-            "TRFKYTR12715",
-            "TRFKYTRA2617",
-            "TRFTRYB12714",
-            "TRFTRYBA2626",
-            "TRFTRYBA2642",
-            "TRFTRYBE2614"
-          ]
+          "only_kap": []
         },
         "top_weight_differences": [],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "ca62d0624b66fe3b1f95739e227c202bbf49b785a9f777f76cba2185a274c2b7",
+      "holdings_fingerprint": "2ede7b246a3f29422b1f19164fba64826e35b178b480c449c5efe4bc41221d32",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "TP2",
       "portfolio_period": "2026-08",
       "holdings_report_publish_date": 1788336136000,
-      "holdings_record_count": 82,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1681520,
@@ -428,7 +409,7 @@
         "latest_kap_period": "2026-08",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 3,
-        "distinct_kap_codes": 69,
+        "distinct_kap_codes": 5,
         "comparable_unique_codes": 2,
         "ambiguous_duplicate_codes": [],
         "different_source_only_codes": {
@@ -436,39 +417,27 @@
             "VAKIFBANK"
           ],
           "only_kap": [
-            "TRD061027T33",
-            "TRD080927T34",
-            "TRDHVKA92610",
-            "TRDHVKAE2629",
-            "TRDKTLMK2633",
-            "TRDNVKAE2647",
-            "TRDNVKAK2623",
             "TRDTERV12719",
             "TRDTERVK2618",
-            "TRFBLLYA2646",
-            "TRFDEKOK2628",
-            "TRFDSBK92626",
-            "TRFDVYS62719",
-            "TRFEMIR12716",
-            "TRFEMIR22715"
+            "TRT061228T16"
           ]
         },
         "top_weight_differences": [],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "c2b6c91f1878d37dc29304ef0d20b70ba840ab4909a9a99347be3743824cb625",
+      "holdings_fingerprint": "4b6e59684cecc4bb95c6e537f7bbea42a61a6239819fa0de383347b39aa356cc",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "THF",
       "portfolio_period": "2026-08",
       "holdings_report_publish_date": 1788336136000,
-      "holdings_record_count": 116,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1681478,
@@ -646,52 +615,45 @@
         "latest_kap_period": "2026-08",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 78,
-        "distinct_kap_codes": 79,
-        "comparable_unique_codes": 44,
-        "ambiguous_duplicate_codes": [
-          "AEFES",
-          "AKBNK",
-          "AKSEN",
-          "ASELS",
-          "ASTOR",
-          "BIMAS",
-          "BRSAN",
-          "CIMSA",
-          "EKGYO",
-          "ENKAI",
-          "EREGL",
-          "FROTO",
-          "GARAN",
-          "GUBRF",
-          "ISCTR",
-          "KCHOL",
-          "KRDMD",
-          "MGROS",
-          "OYAKC",
-          "PETKM"
-        ],
+        "distinct_kap_codes": 5,
+        "comparable_unique_codes": 5,
+        "ambiguous_duplicate_codes": [],
         "different_source_only_codes": {
-          "only_original": [],
-          "only_kap": [
-            "TRFDEKO22717"
-          ]
+          "only_original": [
+            "AEFES",
+            "AKBNK",
+            "AKSEN",
+            "ALKLC",
+            "ALTNY",
+            "ASELS",
+            "ASTOR",
+            "ATATR",
+            "BIGEN",
+            "BIMAS",
+            "BINHO",
+            "BLUME",
+            "BOBET",
+            "BRSAN",
+            "BSOKE"
+          ],
+          "only_kap": []
         },
         "top_weight_differences": [],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "a52ea25e1e765bae368217baf9b0ccda0fa103a70fc7273cbf29a6d44b7ff595",
+      "holdings_fingerprint": "c1639a2171caafa235f8ce4d4c4b58406f860c4a2a52ba86d58badf65dbec320",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "KHA",
       "portfolio_period": "2026-09",
       "holdings_report_publish_date": 1791361582000,
-      "holdings_record_count": 56,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1711835,
@@ -866,54 +828,33 @@
         "latest_kap_period": "2026-09",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 75,
-        "distinct_kap_codes": 54,
-        "comparable_unique_codes": 28,
+        "distinct_kap_codes": 5,
+        "comparable_unique_codes": 1,
         "ambiguous_duplicate_codes": [
           "AKBNK",
-          "ASELS",
-          "BIMAS",
-          "EKGYO",
-          "EREGL",
-          "GARAN",
-          "GUBRF",
-          "ISCTR",
-          "KCHOL",
-          "MGROS",
-          "PETKM",
-          "PGSUS",
           "SAHOL",
-          "SISE",
-          "TAVHL",
           "TCELL",
-          "THYAO",
-          "TOASO",
-          "TUPRS",
-          "ULKER"
+          "YKBNK"
         ],
         "different_source_only_codes": {
           "only_original": [
+            "A1CAP",
+            "A1YEN",
             "AC4",
+            "AEFES",
+            "AGHOL",
+            "ALARK",
+            "ALKLC",
             "ANELE",
+            "ARCLK",
+            "ASELS",
             "ATATR",
-            "BIZIM",
-            "BRKO",
-            "CWENE",
-            "DSTKF",
-            "EUPWR",
-            "GESAN",
-            "HALKB",
-            "HEDEF",
-            "KORDS",
-            "PKV",
-            "PSGYO",
-            "SASA"
+            "BIGEN",
+            "BIMAS",
+            "BIOEN",
+            "BIZIM"
           ],
-          "only_kap": [
-            "CITAS",
-            "KTLEV",
-            "NETGL",
-            "OZATD"
-          ]
+          "only_kap": []
         },
         "top_weight_differences": [
           {
@@ -921,137 +862,23 @@
             "original_weight_pct": 2.64,
             "latest_weight_pct": 11.06,
             "difference_percentage_points": 8.42
-          },
-          {
-            "asset_code": "SELEC",
-            "original_weight_pct": 5.76,
-            "latest_weight_pct": 1.27,
-            "difference_percentage_points": -4.49
-          },
-          {
-            "asset_code": "TRHOL",
-            "original_weight_pct": 4.89,
-            "latest_weight_pct": 0.52,
-            "difference_percentage_points": -4.37
-          },
-          {
-            "asset_code": "PEKGY",
-            "original_weight_pct": 6.52,
-            "latest_weight_pct": 3.41,
-            "difference_percentage_points": -3.11
-          },
-          {
-            "asset_code": "BIGEN",
-            "original_weight_pct": 3.85,
-            "latest_weight_pct": 1.43,
-            "difference_percentage_points": -2.42
-          },
-          {
-            "asset_code": "ALKLC",
-            "original_weight_pct": 2.97,
-            "latest_weight_pct": 1.38,
-            "difference_percentage_points": -1.59
-          },
-          {
-            "asset_code": "TTKOM",
-            "original_weight_pct": 1.09,
-            "latest_weight_pct": 2.15,
-            "difference_percentage_points": 1.06
-          },
-          {
-            "asset_code": "GLRYH",
-            "original_weight_pct": 0.84,
-            "latest_weight_pct": 0.01,
-            "difference_percentage_points": -0.83
-          },
-          {
-            "asset_code": "ENJSA",
-            "original_weight_pct": 0.51,
-            "latest_weight_pct": 1.31,
-            "difference_percentage_points": 0.8
-          },
-          {
-            "asset_code": "KRDMD",
-            "original_weight_pct": 0.41,
-            "latest_weight_pct": 1.09,
-            "difference_percentage_points": 0.68
-          },
-          {
-            "asset_code": "FROTO",
-            "original_weight_pct": 0.24,
-            "latest_weight_pct": 0.91,
-            "difference_percentage_points": 0.67
-          },
-          {
-            "asset_code": "ARCLK",
-            "original_weight_pct": 0.22,
-            "latest_weight_pct": 0.8,
-            "difference_percentage_points": 0.58
-          },
-          {
-            "asset_code": "TKFEN",
-            "original_weight_pct": 0.15,
-            "latest_weight_pct": 0.69,
-            "difference_percentage_points": 0.54
-          },
-          {
-            "asset_code": "ENKAI",
-            "original_weight_pct": 0.32,
-            "latest_weight_pct": 0.82,
-            "difference_percentage_points": 0.5
-          },
-          {
-            "asset_code": "AEFES",
-            "original_weight_pct": 0.22,
-            "latest_weight_pct": 0.7,
-            "difference_percentage_points": 0.48
-          },
-          {
-            "asset_code": "SKBNK",
-            "original_weight_pct": 0.53,
-            "latest_weight_pct": 0.06,
-            "difference_percentage_points": -0.47
-          },
-          {
-            "asset_code": "DOHOL",
-            "original_weight_pct": 0.19,
-            "latest_weight_pct": 0.64,
-            "difference_percentage_points": 0.45
-          },
-          {
-            "asset_code": "ISMEN",
-            "original_weight_pct": 0.12,
-            "latest_weight_pct": 0.44,
-            "difference_percentage_points": 0.32
-          },
-          {
-            "asset_code": "BIOEN",
-            "original_weight_pct": 0.17,
-            "latest_weight_pct": 0.48,
-            "difference_percentage_points": 0.31
-          },
-          {
-            "asset_code": "AGHOL",
-            "original_weight_pct": 0.1,
-            "latest_weight_pct": 0.39,
-            "difference_percentage_points": 0.29
           }
         ],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "fc790b8dadc88c028b14cd0144dc5a7e0274d1fb901ba31ad03398649bc6c327",
+      "holdings_fingerprint": "12587de304fe5251f365303826b3f88f3eb4067ef17f9c32c8ed3f015804cad4",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "PRY",
       "portfolio_period": "2026-08",
       "holdings_report_publish_date": 1788876690000,
-      "holdings_record_count": 96,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1678749,
@@ -1228,48 +1055,38 @@
         "latest_kap_period": "2026-08",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 8,
-        "distinct_kap_codes": 91,
-        "comparable_unique_codes": 6,
+        "distinct_kap_codes": 5,
+        "comparable_unique_codes": 3,
         "ambiguous_duplicate_codes": [],
         "different_source_only_codes": {
           "only_original": [
+            "BIMAS",
+            "EREGL",
             "HALKBANK",
-            "ODEABANK"
+            "ODEABANK",
+            "PGSUS"
           ],
           "only_kap": [
-            "TRB100227T13",
-            "TRD151227T14",
-            "TRDDGERA2617",
-            "TRDDKVR12728",
-            "TRDDKVRA2628",
-            "TRDDKYL12717",
-            "TRDHVKAE2629",
-            "TRDHVKAK2613",
-            "TRDNVKA12715",
-            "TRDNVKA92618",
-            "TRDNVKA92626",
-            "TRDNVKAA2633",
-            "TRDNVKAE2613",
-            "TRDNVKAK2631",
-            "TRFADLV62714"
+            "TRT090130T12",
+            "TRT210235T10"
           ]
         },
         "top_weight_differences": [],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "eff319061194dcd4041e0764cbeebedd19619067b98bada2372268f366c1eb61",
+      "holdings_fingerprint": "8bc6c9b29da1ac1721cfd0db89beae67592730b7700def6e1ada5c074e4b5a89",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "HEH",
       "portfolio_period": "2026-09-13",
       "holdings_report_publish_date": 1789571943000,
-      "holdings_record_count": 140,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1680720,
@@ -1439,55 +1256,55 @@
       "holdings_used_in_original_dashboard": false,
       "fund_name": "HEDEF PORTFÖY ALGO EVEREST İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
       "original_vs_latest": {
-        "status": "CROSS_SOURCE_REFERENCE_ONLY",
+        "status": "INSUFFICIENT_COMPARABLE_CODES",
         "original_portfolio_period": "UNKNOWN",
         "latest_kap_period": "2026-09-13",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 57,
-        "distinct_kap_codes": 57,
-        "comparable_unique_codes": 10,
+        "distinct_kap_codes": 4,
+        "comparable_unique_codes": 0,
         "ambiguous_duplicate_codes": [
-          "AEFES",
-          "AKBNK",
-          "AKSEN",
-          "ALARK",
-          "ARCLK",
-          "ASELS",
-          "ASTOR",
-          "BIMAS",
-          "BRSAN",
-          "CIMSA",
-          "DOAS",
-          "DOHOL",
-          "EKGYO",
-          "ENJSA",
-          "ENKAI",
-          "EREGL",
-          "FROTO",
-          "GARAN",
-          "GUBRF",
-          "HALKB"
+          "SAHOL",
+          "SASA",
+          "TUPRS",
+          "YKBNK"
         ],
         "different_source_only_codes": {
-          "only_original": [],
+          "only_original": [
+            "AEFES",
+            "AKBNK",
+            "AKSEN",
+            "ALARK",
+            "ARCLK",
+            "ARFYE",
+            "ARZUM",
+            "ASELS",
+            "ASTOR",
+            "BIGTK",
+            "BIMAS",
+            "BRSAN",
+            "CIMSA",
+            "DOAS",
+            "DOHOL"
+          ],
           "only_kap": []
         },
         "top_weight_differences": [],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "479272895f744c28c1f226f814c691d66af7aee8bb4cf3c74cef105f04b21fb2",
+      "holdings_fingerprint": "0adcc9523b4aa3a2ab37894004d6c3541dc1f428fb8090f3a9d9548e615e1aed",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "KSA",
       "portfolio_period": "2026-09-20",
       "holdings_report_publish_date": 1789592580000,
-      "holdings_record_count": 77,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1680753,
@@ -1662,7 +1479,7 @@
         "latest_kap_period": "2026-09-20",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 6,
-        "distinct_kap_codes": 67,
+        "distinct_kap_codes": 2,
         "comparable_unique_codes": 0,
         "ambiguous_duplicate_codes": [],
         "different_source_only_codes": {
@@ -1675,39 +1492,26 @@
             "VAKIFBANK"
           ],
           "only_kap": [
-            "TRDHDFVE2623",
-            "TRDHDFVK2617",
-            "TRDZKBV12725",
-            "TRDZKBVK2610",
-            "TRFADLVE2612",
-            "TRFAKADA2612",
-            "TRFBFOK32717",
-            "TRFBVYSK2611",
-            "TRFCGDF12718",
-            "TRFCGDF32724",
-            "TRFDBNK72728",
-            "TRFDEKOK2610",
-            "TRFDGRVK2612",
-            "TRFDVYS32712",
-            "TRFDVYS62719"
+            "TRSHYBA82711",
+            "TRT080530T19"
           ]
         },
         "top_weight_differences": [],
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "30d2f7abfe6debe45dd4782e647bbc0fb87de99a02191c218e7699c93ab83ec8",
+      "holdings_fingerprint": "a2958d4527afaab7cdca0300528816426f29288deba0faef55336b8ccbb9f69f",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
       "code": "AC4",
       "portfolio_period": "2026-09",
       "holdings_report_publish_date": 1791361582000,
-      "holdings_record_count": 10,
+      "holdings_record_count": 6,
       "latest_disclosures": [
         {
           "index": 1711878,
@@ -1882,7 +1686,7 @@
         "latest_kap_period": "2026-09",
         "periods_confirmed_equal": false,
         "distinct_original_codes": 2,
-        "distinct_kap_codes": 8,
+        "distinct_kap_codes": 4,
         "comparable_unique_codes": 0,
         "ambiguous_duplicate_codes": [],
         "different_source_only_codes": {
@@ -1891,13 +1695,9 @@
             "VAKIFBANK"
           ],
           "only_kap": [
-            "TRB100227T13",
-            "TRFA1CPK2619",
             "TRFBLLYA2646",
             "TRT010328T12",
-            "TRT040729T14",
             "TRT061228T16",
-            "TRT160627T13",
             "TRT170528T12"
           ]
         },
@@ -1905,11 +1705,11 @@
         "difference_unit": "percentage_points",
         "methodology": "Only exact unique asset-code matches are compared. Missing/duplicate codes are not inferred. Original report period is unknown. Differences may be valuation/reporting/source differences; NEVER inferred trades, defaults or payments."
       },
-      "holdings_fingerprint": "07dfb0abd461cf34f503e3b26f0341d474e20adc9cb8652234b9ef8cf606be90",
+      "holdings_fingerprint": "d16e371b8928ca126c17070b4c068baf5a7c7b6181be1aeaf15748bdbef8c764",
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": false,
+      "holdings_changed_since_last_scan": true,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     }
   ],
