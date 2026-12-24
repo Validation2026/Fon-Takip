@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-23T23:58:19+03:00",
+  "retrieved_at": "2026-12-24T17:31:20+03:00",
   "source": "Fonoloji KAP-derived data",
   "status": "PILOT_VERIFIED",
   "watched_funds": [
@@ -225,7 +225,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -430,7 +430,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -646,7 +646,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -871,7 +871,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -1079,7 +1079,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -1297,7 +1297,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -1504,7 +1504,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     },
     {
@@ -1709,7 +1709,7 @@
       "comparison_baseline_available": true,
       "new_disclosures_since_last_scan": [],
       "source_portfolio_period_changed_since_last_scan": false,
-      "holdings_changed_since_last_scan": true,
+      "holdings_changed_since_last_scan": false,
       "change_note": "New disclosures are computed only after a baseline scan. A changed fingerprint may be a provider correction, not a trade."
     }
   ],
